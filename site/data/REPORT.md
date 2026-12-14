@@ -1,4 +1,4 @@
-## Arsenal Atlas – Datenstand 2026-12-07T13:43:47.296Z
+## Arsenal Atlas – Datenstand 2026-12-14T19:32:13.535Z
 
 ### K
 - Kategorie „Flugzeugtyp des Ersten Weltkrieges (Deutsches Reich)“ (Tiefe 1): 369 Artikel aus 13 Kategorien
@@ -11,12 +11,12 @@
 - Kategorie „Luftstreitkräfte (Deutsches Kaiserreich)“ (Tiefe 2): 323 Artikel aus 11 Kategorien
 - Suche "Erster Weltkrieg" incategory:Maschinengewehr: 4 Treffer
 - Suche "deutschen Heer" Gewehr eingeführt: 22 Treffer
-- Suche "Deutschen Heeres" Gewehr OR Karabiner OR Pistole OR Revolver: 999 Treffer
-- Suche "Erster Weltkrieg" deutsche Handgranate OR Minenwerfer OR Granatwerfer: 997 Treffer
+- Suche "Deutschen Heeres" Gewehr OR Karabiner OR Pistole OR Revolver: 994 Treffer
+- Suche "Erster Weltkrieg" deutsche Handgranate OR Minenwerfer OR Granatwerfer: 996 Treffer
 - Suche "Erster Weltkrieg" Krupp Feldkanone OR Haubitze OR Mörser: 261 Treffer
-- Suche "Kaiserlichen Marine" Schiffsgeschütz OR Torpedo: 998 Treffer
-- Suche "Ersten Weltkrieg" Stahlhelm OR Gasmaske OR Feldgrau OR Uniform deutsch: 997 Treffer
-- Suche "Ersten Weltkrieg" deutsches Flugabwehrgeschütz OR Ballonabwehrkanone: 500 Treffer
+- Suche "Kaiserlichen Marine" Schiffsgeschütz OR Torpedo: 996 Treffer
+- Suche "Ersten Weltkrieg" Stahlhelm OR Gasmaske OR Feldgrau OR Uniform deutsch: 996 Treffer
+- Suche "Ersten Weltkrieg" deutsches Flugabwehrgeschütz OR Ballonabwehrkanone: 983 Treffer
 - Suche incategory:"Handwaffe" "Deutsches Heer" Kaiserreich: 0 Treffer
 - Suche "Erster Weltkrieg" "Deutsches Heer" Geschütz: 3 Treffer
 - Suche "Erster Weltkrieg" deutscher Panzerwagen: 54 Treffer
@@ -24,10 +24,10 @@
 - Streitkräfte in Wikidata: Kaiserliche Marine (Q156649), Schutztruppe (Q513069), Luftstreitkräfte (Deutsches Kaiserreich) (Q678503), Deutsches Heer (Deutsches Kaiserreich) (Q313422)
 - Staaten (verwendet von): Deutsches Kaiserreich (Q43287)
 - Wikidata „betrieben/verwendet von“: 788 Artikel
-- Kandidaten gesamt: 4423
-- Jahreszahlen aus dem Artikelanfang ergänzt: 178 von 427
-- Ergebnis: 1318 Einträge · mit Foto 1057 · mit Jahr 1069 · je Kategorie {"Z":29,"W":16,"A":128,"S":807,"M":5,"R":11,"F":299,"P":20,"K":2,"H":1}
-- Aussortiert: {"excluded":1986,"unclassified":718,"disambig":50,"otherEra":158,"generic":37}
+- Kandidaten gesamt: 4724
+- Jahreszahlen aus dem Artikelanfang ergänzt: 241 von 601
+- Ergebnis: 1353 Einträge · mit Foto 1016 · mit Jahr 993 · je Kategorie {"W":16,"Z":32,"S":832,"A":133,"M":5,"F":300,"R":11,"P":21,"K":2,"H":1}
+- Aussortiert: {"excluded":2268,"unclassified":755,"disambig":45,"otherEra":129,"generic":16}
 
 ### R
 - Kategorie „Militärschiff (Reichsmarine)“ (Tiefe 2): 105 Artikel aus 18 Kategorien
@@ -44,9 +44,9 @@
 - Staaten (verwendet von): Weimarer Republik (Q41304)
 - Wikidata „betrieben/verwendet von“: 36 Artikel
 - Kandidaten gesamt: 288
-- Jahreszahlen aus dem Artikelanfang ergänzt: 23 von 40
-- Ergebnis: 104 Einträge · mit Foto 85 · mit Jahr 87 · je Kategorie {"W":4,"S":81,"A":8,"P":1,"F":2,"Z":2,"K":1,"R":5}
-- Aussortiert: {"excluded":59,"unclassified":38,"disambig":0,"otherEra":80,"generic":2}
+- Jahreszahlen aus dem Artikelanfang ergänzt: 31 von 55
+- Ergebnis: 117 Einträge · mit Foto 96 · mit Jahr 93 · je Kategorie {"S":94,"W":4,"A":8,"F":2,"Z":2,"K":1,"R":4,"P":2}
+- Aussortiert: {"excluded":59,"unclassified":38,"disambig":0,"otherEra":68,"generic":1}
 
 ### W
 - Kategorie „Kettenfahrzeug der Wehrmacht“ (Tiefe 3): 192 Artikel aus 5 Kategorien
@@ -69,9 +69,9 @@
 - Staaten (verwendet von): NS-Staat (Q7318)
 - Wikidata „betrieben/verwendet von“: 1266 Artikel
 - Kandidaten gesamt: 4201
-- Jahreszahlen aus dem Artikelanfang ergänzt: 473 von 1006
-- Ergebnis: 2260 Einträge · mit Foto 1540 · mit Jahr 1727 · je Kategorie {"S":1238,"A":247,"W":79,"R":130,"K":59,"M":23,"Z":81,"P":130,"F":262,"H":11}
-- Aussortiert: {"excluded":891,"unclassified":541,"disambig":34,"otherEra":46,"generic":51}
+- Jahreszahlen aus dem Artikelanfang ergänzt: 601 von 1391
+- Ergebnis: 2306 Einträge · mit Foto 1360 · mit Jahr 1516 · je Kategorie {"S":1271,"A":247,"M":23,"W":79,"R":138,"K":59,"Z":83,"P":132,"F":263,"H":11}
+- Aussortiert: {"excluded":891,"unclassified":542,"disambig":3,"otherEra":45,"generic":32}
 
 ### N
 - Liste „Liste der Technik und Bewaffnung der NVA“: 388 verlinkte Artikel
@@ -79,10 +79,10 @@
 - Kategorie „Militärschiffsklasse (Volksmarine)“ (Tiefe 1): 23 Artikel aus 1 Kategorien
 - Kategorie „Nationale Volksarmee“ (Tiefe 3): 556 Artikel aus 35 Kategorien
 - Suche "Nationale Volksarmee" incategory:"Militärisches Kettenfahrzeug": 0 Treffer
-- Suche "Nationalen Volksarmee" Panzer: 189 Treffer
+- Suche "Nationalen Volksarmee" Panzer: 190 Treffer
 - Suche Volksmarine Schiffsklasse: 20 Treffer
 - Suche "Nationalen Volksarmee" Flugzeug: 186 Treffer
-- Suche "Nationalen Volksarmee" Hubschrauber: 104 Treffer
+- Suche "Nationalen Volksarmee" Hubschrauber: 105 Treffer
 - Suche "Nationalen Volksarmee" Lastkraftwagen: 24 Treffer
 - Suche "Nationalen Volksarmee" Handwaffe: 16 Treffer
 - Suche "Nationalen Volksarmee" Uniform Ausrüstung: 88 Treffer
@@ -101,11 +101,11 @@
 - Kategorie „Militärschiff (Bundeswehr)“ (Tiefe 3): 172 Artikel aus 35 Kategorien
 - Kategorie „Militärschiffsklasse (Bundeswehr)“ (Tiefe 2): 89 Artikel aus 1 Kategorien
 - Kategorie „Militärische Ausrüstung (Bundeswehr)“ (Tiefe 2): 437 Artikel aus 23 Kategorien
-- Kategorie „Bundeswehr“ (Tiefe 2): 1698 Artikel aus 72 Kategorien
+- Kategorie „Bundeswehr“ (Tiefe 2): 1699 Artikel aus 72 Kategorien
 - Liste „Liste von Handwaffen der Bundeswehr“: 191 verlinkte Artikel
 - Liste „Liste von Luftfahrzeugen der Bundeswehr“: 182 verlinkte Artikel
 - Liste „Liste von Kettenfahrzeugen der Bundeswehr“: 133 verlinkte Artikel
-- Liste „Liste von Radfahrzeugen der Bundeswehr“: 173 verlinkte Artikel
+- Liste „Liste von Radfahrzeugen der Bundeswehr“: 177 verlinkte Artikel
 - Liste „Liste der Schiffe der Bundeswehr“: 281 verlinkte Artikel
 - Suche Bundeswehr incategory:Maschinengewehr: 11 Treffer
 - Suche Bundeswehr incategory:Lenkflugkörper: 13 Treffer
@@ -113,22 +113,20 @@
 - Streitkräfte in Wikidata: Bundeswehr (Q56010), Bundesmarine (Q314103), Deutsche Marine (Q56015), Heeresflieger (Q1593564), Streitkräftebasis (Q56017), Heer (Bundeswehr) (Q11322507), Luftwaffe (Bundeswehr) (Q56013)
 - Staaten (verwendet von): keine
 - Wikidata „betrieben/verwendet von“: 381 Artikel
-- Kandidaten gesamt: 2653
+- Kandidaten gesamt: 2654
 - Jahreszahlen aus dem Artikelanfang ergänzt: 211 von 418
 - Ergebnis: 796 Einträge · mit Foto 722 · mit Jahr 589 · je Kategorie {"S":256,"Z":95,"W":52,"M":12,"A":25,"F":103,"P":70,"R":104,"K":42,"H":37}
-- Aussortiert: {"excluded":1129,"unclassified":564,"disambig":1,"otherEra":30,"generic":27}
+- Aussortiert: {"excluded":1130,"unclassified":564,"disambig":1,"otherEra":30,"generic":27}
 
 ### Highlights
-Highlights: 272 von 280 zugeordnet, 263 mit Foto
-Ohne passenden Artikel: Kfz 13, Feldfernsprecher 33, Zielfernrohr ZF 39, MP2 (Uzi), LARS 110 mm, Biber, Gefechtshelm B826, Nachtsichtbrille Lucie
+Highlights: 274 von 280 zugeordnet, 265 mit Foto
+Ohne passenden Artikel: Kfz 13, Feldfernsprecher 33, Zielfernrohr ZF 39, LARS 110 mm, Gefechtshelm B826, Nachtsichtbrille Lucie
 
 #### Gründe
 - **Kfz 13** – direkt: nicht gefunden; Suche: Kfz-Kennzeichen (Türkei) [ns 0; Einordnung R; Ausschluss Kategorie:Kraftfahrzeugkennzeichen nach Staat; Kategorien: Kategorie:Kraftfahrzeugkennzeichen nach Staat, Kategorie:Straßenverkehr (Türkei)] | Kfz-Kennzeichen (Deutschland) [ns 0; Einordnung R; Ausschluss Kategorie:Kraftfahrzeugkennzeichen (Deutschland); Kategorien: Kategorie:Kraftfahrzeugkennzeichen (Deutschland), Kategorie:Wikipedia:Lesenswert] | Panzerspähwagen Sd.Kfz. 234 [ns 0; Einordnung R; Ausschluss –; Kategorien: Kategorie:Aufklärungspanzer der Wehrmacht, Kategorie:Militärisches Radfahrzeug (8×8), Kategorie:Radpanzer] | Schwerer Panzerspähwagen [ns 0; Einordnung P; Ausschluss –; Kategorien: Kategorie:Aufklärungspanzer der Wehrmacht, Kategorie:Museumsbestand (Wehrtechnische Studiensammlung Koblenz), Kategorie:Radfahrzeug der Wehrmacht, Kategorie:Reichswehr] | Autoversicherung [ns 0; Einordnung null; Ausschluss –; Kategorien: Kategorie:Kfz-Versicherungen, Kategorie:Versicherungsart, Kategorie:Versicherungsrecht]
 - **Feldfernsprecher 33** – direkt: nicht gefunden; Suche: Liste von Auslandshilfen für die Ukraine seit 2014 [ns 0; Einordnung null; Ausschluss –; Kategorien: Kategorie:Humanitäre Hilfe (Militär), Kategorie:Humanitäre Hilfsaktion, Kategorie:Liste (Politik), Kategorie:Russisch-Ukrainischer Krieg] | Wehrmacht [ns 0; Einordnung null; Ausschluss –; Kategorien: Kategorie:Aufgelöst 1946, Kategorie:Deutschland im Zweiten Weltkrieg, Kategorie:Gegründet 1935, Kategorie:Wehrmacht] | Luftstreitkräfte (Deutsches Kaiserreich) [ns 0; Einordnung F; Ausschluss –; Kategorien: Kategorie:Ballonfahren (Deutschland), Kategorie:Deutsche Militärgeschichte (Erster Weltkrieg), Kategorie:Gegründet 1913, Kategorie:Historische Luftstreitkraft, Kategorie:Luftschifffahrt (Deutschland), Kategorie:Luftstreitkräfte (Deutsches Kaiserreich), Kategorie:Luftstreitkräfte im Ersten Weltkrieg]
-- **Zielfernrohr ZF 39** – direkt: nicht gefunden; Suche: Scharfschützengewehr [ns 0; Einordnung W; Ausschluss –; Kategorien: Kategorie:Scharfschütze, Kategorie:Scharfschützengewehr] | Scharfschütze [ns 0; Einordnung null; Ausschluss –; Kategorien: Kategorie:Allgemeine Truppenkunde, Kategorie:Berufliche Funktion der Polizei, Kategorie:Infanterie, Kategorie:Kriegs- und Gefechtsführung, Kategorie:Scharfschütze, Kategorie:Waffengebrauch] | Berlin-Lübecker Maschinenfabriken [ns 0; Einordnung null; Ausschluss Kategorie:Ehemaliger Waffenhersteller; Kategorien: Kategorie:Ehemaliger Waffenhersteller, Kategorie:Ehemaliges Unternehmen (Lübeck), Kategorie:Lübeck-St. Gertrud, Kategorie:Lübeck im 20. Jahrhundert, Kategorie:NS-Zwangsarbeit, Kategorie:Unternehmen (Deutsches Reich, 1933–1945), Kategorie:Unternehmensgründung 1934, Kategorie:Wehr- und Rüstungswirtschaft im Nationalsozialismus] | Leopard 1 [ns 0; Einordnung P; Ausschluss –; Kategorien: Kategorie:Kampfpanzer, Kategorie:Kettenfahrzeug der Bundeswehr, Kategorie:Krauss-Maffei Wegmann, Kategorie:Museumsbestand (Wehrtechnische Studiensammlung Koblenz), Kategorie:Rheinmetall, Kategorie:Wikipedia:Exzellent]
-- **MP2 (Uzi)** – direkt: nicht gefunden; Suche: Uzi [ns 0; Einordnung W; Ausschluss –; Kategorien: Kategorie:Maschinenpistole, Kategorie:Militärische Ausrüstung (Israel)] | HK MP5 [ns 0; Einordnung W; Ausschluss –; Kategorien: Kategorie:Führungs- und Einsatzmittel, Kategorie:Heckler-&-Koch-Waffe, Kategorie:Maschinenpistole, Kategorie:Militärische Ausrüstung (Bundeswehr), Kategorie:Wikipedia:Exzellent] | Beretta M1938 [ns 0; Einordnung W; Ausschluss –; Kategorien: Kategorie:Beretta-Waffe, Kategorie:Maschinenpistole, Kategorie:Militärische Ausrüstung (Italien)] | Maschinenfabrik Geipel [ns 0; Einordnung null; Ausschluss Kategorie:Ehemaliger Waffenhersteller; Kategorien: Kategorie:Aufgelöst 1961, Kategorie:Ehemaliger Waffenhersteller, Kategorie:Ehemaliges Unternehmen (Erfurt), Kategorie:Krämpfervorstadt, Kategorie:Produzierendes Unternehmen (Erfurt), Kategorie:Rüstungshersteller (Deutschland), Kategorie:Unternehmensgründung 1924] | Liste von Handwaffen der Bundeswehr [ns 0; Einordnung null; Ausschluss –; Kategorien: Kategorie:Liste (Bundeswehrmaterial), Kategorie:Liste (Handfeuerwaffen)]
+- **Zielfernrohr ZF 39** – direkt: nicht gefunden; Suche: Scharfschützengewehr [ns 0; Einordnung W; Ausschluss –; Kategorien: Kategorie:Scharfschütze, Kategorie:Scharfschützengewehr] | Scharfschütze [ns 0; Einordnung null; Ausschluss –; Kategorien: Kategorie:Allgemeine Truppenkunde, Kategorie:Berufliche Funktion der Polizei, Kategorie:Infanterie, Kategorie:Kriegs- und Gefechtsführung, Kategorie:Scharfschütze, Kategorie:Waffengebrauch] | Leopard 1 [ns 0; Einordnung P; Ausschluss –; Kategorien: Kategorie:Kampfpanzer, Kategorie:Kettenfahrzeug der Bundeswehr, Kategorie:Krauss-Maffei Wegmann, Kategorie:Museumsbestand (Wehrtechnische Studiensammlung Koblenz), Kategorie:Rheinmetall, Kategorie:Wikipedia:Exzellent] | Berlin-Lübecker Maschinenfabriken [ns 0; Einordnung null; Ausschluss Kategorie:Ehemaliger Waffenhersteller; Kategorien: Kategorie:Ehemaliger Waffenhersteller, Kategorie:Ehemaliges Unternehmen (Lübeck), Kategorie:Lübeck-St. Gertrud, Kategorie:Lübeck im 20. Jahrhundert, Kategorie:NS-Zwangsarbeit, Kategorie:Unternehmen (Deutsches Reich, 1933–1945), Kategorie:Unternehmensgründung 1934, Kategorie:Wehr- und Rüstungswirtschaft im Nationalsozialismus]
 - **LARS 110 mm** – direkt: nicht gefunden; Suche: Artillerie [ns 0; Einordnung A; Ausschluss Kategorie:Truppengattung; Kategorien: Kategorie:Artillerie, Kategorie:Truppengattung] | Raketenwerfer [ns 0; Einordnung A; Ausschluss –; Kategorien: Kategorie:Artillerie, Kategorie:Raketenartillerie, Kategorie:Raketenwerfer] | Kaga (Schiff, 1928) [ns 0; Einordnung S; Ausschluss –; Kategorien: Kategorie:Flugzeugträger (Japanisches Kaiserreich), Kategorie:Militärschiff (Kawasaki), Kategorie:Schiff im Pazifikkrieg, Kategorie:Schiffsverlust 1942, Kategorie:Schiffsverlust im Zweiten Weltkrieg, Kategorie:Tosa-Klasse] | Fubuki-Klasse [ns 0; Einordnung S; Ausschluss –; Kategorien: Kategorie:Fubuki-Klasse, Kategorie:Militärschiffsklasse (Japanisches Kaiserreich), Kategorie:Zerstörerklasse] | Katori (Schiff, 1906) [ns 0; Einordnung S; Ausschluss –; Kategorien: Kategorie:Katori-Klasse (1906), Kategorie:Schiff im Ersten Weltkrieg]
-- **Biber** – direkt: nicht gefunden; Suche: Panzer [ns 0; Einordnung P; Ausschluss –; Kategorien: Kategorie:Panzer, Kategorie:Wikipedia:Lesenswert] | Leopard 1 [ns 0; Einordnung P; Ausschluss –; Kategorien: Kategorie:Kampfpanzer, Kategorie:Kettenfahrzeug der Bundeswehr, Kategorie:Krauss-Maffei Wegmann, Kategorie:Museumsbestand (Wehrtechnische Studiensammlung Koblenz), Kategorie:Rheinmetall, Kategorie:Wikipedia:Exzellent] | Liste von Panzermodellen nach 1945 [ns 0; Einordnung P; Ausschluss –; Kategorien: Kategorie:Liste (militärische Landfahrzeuge), Kategorie:Panzer] | Brückenlegepanzer M48 [ns 0; Einordnung P; Ausschluss –; Kategorien: Kategorie:Kettenfahrzeug der Bundeswehr, Kategorie:Militärisches Brückenlegesystem, Kategorie:Pionierpanzer, Kategorie:US-amerikanisches Militärfahrzeug] | Dachs (Panzer) [ns 0; Einordnung P; Ausschluss –; Kategorien: Kategorie:Kettenfahrzeug der Bundeswehr, Kategorie:Pionierpanzer, Kategorie:Rheinmetall]
 - **Gefechtshelm B826** – direkt: nicht gefunden; Suche: keine Treffer
 - **Nachtsichtbrille Lucie** – direkt: nicht gefunden; Suche: keine Treffer
 
@@ -221,7 +219,7 @@ Ohne passenden Artikel: Kfz 13, Feldfernsprecher 33, Zielfernrohr ZF 39, MP2 (Uz
 | DFS 230 | DFS 230 | ja |
 | Flugzeugträger Graf Zeppelin | Graf Zeppelin (Schiff, 1938) | ja |
 | U-Boot-Typ IX | U-Boot-Klasse IX | ja |
-| Panzerkampfwagen 38(t) | Panzerkampfwagen IV | ja |
+| Panzerkampfwagen 38(t) | Panzerkampfwagen II | ja |
 | Sd.Kfz. 251 | Schützenpanzerwagen Sd.Kfz. 251 | ja |
 | Eihandgranate 39 | Eihandgranate 39 | ja |
 | Zielfernrohr ZF 39 | – | nein |
@@ -335,7 +333,7 @@ Ohne passenden Artikel: Kfz 13, Feldfernsprecher 33, Zielfernrohr ZF 39, MP2 (Uz
 | BTR-60 | BTR-60 | ja |
 | BRDM-2 | BRDM-2 | ja |
 | ZSU-23-4 Schilka | ZSU-23-4 | ja |
-| MP2 (Uzi) | – | nein |
+| MP2 (Uzi) | Uzi | ja |
 | Raketenjagdpanzer 2 | Raketenjagdpanzer 2 | ja |
 | Bell UH-1D | Bell UH-1 | ja |
 | RPG-7 | RPG-7 | ja |
@@ -350,7 +348,7 @@ Ohne passenden Artikel: Kfz 13, Feldfernsprecher 33, Zielfernrohr ZF 39, MP2 (Uz
 | U-Boot-Klasse 206 | Klasse 206 | ja |
 | BMP-1 | BMP-1 | ja |
 | Luchs | Luchs (Spähpanzer) | ja |
-| Biber | – | nein |
+| Biber | Biber (Brückenlegepanzer) | ja |
 | Flakpanzer Gepard | Flugabwehrkanonenpanzer Gepard | ja |
 | Schnellboot Klasse 143 | Albatros-Klasse | ja |
 | MAN-Lkw gl | MAN gl | ja |
@@ -415,4 +413,4 @@ Ohne passenden Artikel: Kfz 13, Feldfernsprecher 33, Zielfernrohr ZF 39, MP2 (Uz
 | G95 | HK416 | ja |
 | F-35A Lightning II | Lockheed Martin F-35 | ja |
 
-1409 Anfragen in 506 s
+2182 Anfragen in 4896 s
